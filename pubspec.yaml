@@ -1,0 +1,32 @@
+name: yeil_balant
+description: "Arguvan İlçe Tarım ve Orman Müdürlüğü için özel olarak tasarlanan bu uygulama, mevcut tarım ve orman bakım süreçlerini dijitalleştirerek eksiklikleri gideriyor, çiftçilerimize akıllı ve enteg"
+publish_to: "none"
+version: 1.0.0
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  http: ^1.0.0
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.1.0
+  shared_preferences: ^2.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icons/dreamflow_icon.jpg
+  remove_alpha_ios: true
